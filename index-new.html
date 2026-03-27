@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style-new.css">
+</head>
+<body>
+    <!--NAVBAR-->
+    <header class="navbar">
+       <div class="logo">Austin App</div>
+       <a href="#" class="signup-link">Sign Up</a>
+       
+       <!--Hamburger(mobile)-->
+       <div class="menu-toggle" id="menu-toggle">
+</div>
+       <!--Menu-->
+       <nav class="nav-links" id="nav-links">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+     <a href="#">Contact</a>
+     <a href="#" class="signup-btn">Sign Up</a>
+       </nav>
+    </header>
+
+    <!--LOGIN SECTION-->
+    <main class="container">
+        <div class="card">
+            <h2>Login</h2>
+            <form>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+
+                <div class="options">
+                    <label>
+                        <input type="checkbox">Remember me
+                    </label>
+                    <a href="#">Forgot password</a>
+                </div>
+                <button type="submit">Sign In</button>
+                <p class="bottom-text">Don't have account?<a href="#">Sign Up</a>
+                </p>
+            </form>
+        </div>
+    </main> 
+    <script src="script.js"></script>  
+</body>
+</html>
